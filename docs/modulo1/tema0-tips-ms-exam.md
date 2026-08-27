@@ -1,6 +1,5 @@
 # Tips y hacks para certificaciones Microsoft
 
-### Descripción
 He hecho 15 examenes de certificación de Miucrosot en 11 años de carrera en tecnología y he aprobado 13 de ellos. Cada examen es diferente pero los patrones entre las certificaciones de Microsoft se repiten. Aquí comparto algunos tips y hacks que me han servido para aprobar los exámenes de certificación de Microsoft.
 
 ---
